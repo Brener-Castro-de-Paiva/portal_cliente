@@ -1,8 +1,8 @@
 // CONFIGURAÇÃO DO SUPABASE
 
-const SUPABASE_URL = "COLE_A_URL_DO_PROJETO";
+const SUPABASE_URL = "https://jmxtodoxnwoebsjttuld.supabase.co";
 
-const SUPABASE_KEY = "COLE_A_CHAVE_PUBLICA";
+const SUPABASE_KEY = "sb_publishable_YDupmBrVEm6i00kIkodNqA_gfNxOKq_";
 
 const banco = window.supabase.createClient(
     SUPABASE_URL,
