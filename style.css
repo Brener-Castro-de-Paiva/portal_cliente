@@ -1,0 +1,135 @@
+/*vamos*/
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f0f4f2;
+    color: #243b35;
+}
+
+[hidden]{
+    display: none !important;
+}
+
+header{
+    background: linear-gradient(135deg,
+    #103d35,
+    #006d77);
+
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.card{
+    background: white;
+    border-radius: 16px;
+    padding: 30px;
+    margin-bottom: 25px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.10);
+}
+
+h2{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #07523f;
+    margin-bottom: 25px;
+}
+
+label{
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+input{
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 18px;
+    border: 1px solid #ccd7d2;
+    border-radius: 8px;
+    font-size: 16px;
+}
+input:focus{
+    outline: 2px solid #35aa76;
+}
+
+button{
+    background: linear-gradient(
+        135deg,
+        #006d77,
+        #16875e
+    );
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+button:hover{
+    box-shadow: 0 0 12px rgba(0, 170, 110, 0.35);
+}
+
+button.secundario{
+    background: #e5f3ed;
+    color: #07523f;
+}
+
+.publicacao{
+    background: #f6faf8;
+    border-left: 4px solid #16875e;
+    padding: 20px;
+    margin-top: 18px;
+    border-radius: 8px;
+}
+
+.publicacao h3{
+    color: #07523f;
+    margin: 10px 0;
+}
+
+.publicacao p{
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+.data{
+    font-size: 13px;
+    color: #526a60;
+}
+
+#mensagem {
+    color: #07523f;
+    margin-bottom: 20px;
+}
+
+footer{
+    text-align: center;
+    font-size: 14px;
+    color: #60766b;
+    padding: 30px;
+}
+
+@media (max-width: 600px){
+    .card{
+        padding: 20px;
+    }
+    button{
+        width: 100%;
+    }
+    header h1 {
+        font-size: 24px;
+    }
+}

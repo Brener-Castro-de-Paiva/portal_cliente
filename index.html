@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <script defer src="script.js"></script>
+    <title>Portal Cliente</title>
+</head>
+<body>
+    <header>
+        <h1>Paiva & Rocha Advocacia</h1>
+        <p>Portal do Cliente</p>
+    </header>
+    
+    <main>
+        <p id="mensagem" role="status"></p>
+
+        <!-- LOGIN E CRIAÇÃO DE CONTA -->
+<section id="autenticacao" class="card">
+         <h2>Acesso ao Portal</h2>
+    <form id="form-auth">
+
+         <label for="email">E-mail</label>
+         <input type="email" 
+                id="email"
+                autocomplete="email"
+                required>
+            <label for="senha">Senha</label>
+            <input type="password"
+                    id="senha"
+                    minlength="8"
+                    required>
+            
+                    <button type="submit value
+                    entrar">Entrar</button>
+
+                    <button type="sumit"
+                            value="cadastrar"
+                            class="secundario">Criar Conta</button>
+    </form>
+</section>
+
+<!-- PAINEL DO CLIENTE -->
+ <section id="painel" hidden>
+    <div class="card">
+        <h2 id="saudacao">Meu Cadastro</h2>
+
+        <form id="form-perfil">
+            <label for="nome">Nome completo</label>
+            <input type="text"
+                    id="nome"
+                    required>
+
+            <label for="cpf">CPF</label>
+            <input type="text"
+                    id="cpf"
+                    inputmode="numeric"
+                    maxlength="11"
+                    pattern="[0-9]{11}"
+                    placeholder="somente números"
+                    required>
+            <button type="submit">
+                Salvar cadastro
+            </button>
+        </form>
+
+    </div>
+    <div class="card">
+        <h2>Minhas Publicações</h2>
+        <button id="atualizar" class="secundario">
+            atualizar publicações
+        </button>
+
+        <div id="lista-publicacoes"> </div>
+
+    </div>
+
+    <button id="sair">Sair do portal</button>
+
+ </section>
+
+</main>
+
+<footer>
+    Paiva & Rocha Advocacia - teste
+</footer>
+
+</body>
+</html>
