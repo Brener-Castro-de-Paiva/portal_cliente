@@ -29,7 +29,7 @@ $("form-auth").addEventListener("submit", async (event) => {
     const password = $("senha").value;
 
     const cadastrar =
-        event.submitter.value === "cadastrar";
+        event.submitter?.value === "cadastrar";
 
     try {
 
@@ -39,7 +39,11 @@ $("form-auth").addEventListener("submit", async (event) => {
 
             resultado = await banco.auth.signUp({
                 email,
-                password
+                password,
+                options: {
+                    emailRedirectTo: window.location.origin
+                        + window.location.pathname
+                }
             });
 
         } else {
@@ -70,7 +74,16 @@ $("form-auth").addEventListener("submit", async (event) => {
 
     } catch (erro) {
 
-        mensagem("Erro: " + erro.message);
+        // Exibe o motivo retornado pelo Supabase sem registrar credenciais.
+        const codigo = erro.code || erro.name || "auth_error";
+
+        console.error("Falha de autenticação:", {
+            codigo,
+            status: erro.status,
+            mensagem: erro.message
+        });
+
+        mensagem("Erro [" + codigo + "]: " + erro.message);
 
     }
 
